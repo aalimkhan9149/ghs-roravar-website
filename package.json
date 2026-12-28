@@ -1,0 +1,17 @@
+{
+  "name": "ghs-roravar-aligarh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Government High School, Roravar, Aligarh — Single-server frontend + Express API + SQLite portal",
+  "main": "server/src/index.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "npm --prefix server ci --omit=dev || npm --prefix server install --omit=dev",
+    "start": "node server/src/index.js",
+    "dev": "node --watch server/src/index.js",
+    "db:seed": "node server/db/seed.js",
+    "db:reset": "node server/db/seed.js --force"
+  }
+}
