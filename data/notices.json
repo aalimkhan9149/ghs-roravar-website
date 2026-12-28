@@ -1,0 +1,102 @@
+{
+  "school": {
+    "nameEn": "Government High School, Roravar, Aligarh",
+    "nameHi": "राजकीय हाई स्कूल, रोरावर, अलीगढ़",
+    "addressEn": "Mullapada, Bhujpura, Roravar, Aligarh, Uttar Pradesh - 202001",
+    "addressHi": "मुल्लापाड़ा, भुजपुरा, रोरावर, अलीगढ़, उत्तर प्रदेश - 202001",
+    "udiseCode": "09121005012",
+    "upmspCode": "061827",
+    "establishedDate": "01 April 2023",
+    "email": "ghsroravar2023@gmail.com",
+    "phone": "+91 9412173421"
+  },
+  "notices": [
+    {
+      "id": "ntc-1",
+      "date": "2026-12-22",
+      "targetClass": "10th",
+      "category": "exam",
+      "urgent": true,
+      "titleHi": "यूपी बोर्ड कक्षा 10 प्री-बोर्ड परीक्षा समय-सारणी 2027 जारी — राजकीय हाई स्कूल, रोरावर में 12 जनवरी से प्रारंभ।",
+      "titleEn": "UP Board Class 10 Pre-Board Exam Timetable 2027 released — starts 12 January at GHS Roravar.",
+      "link": "academics.html#timetable"
+    },
+    {
+      "id": "ntc-2",
+      "date": "2026-12-18",
+      "targetClass": "All",
+      "category": "scholarship",
+      "urgent": true,
+      "titleHi": "यूपी पूर्वदशम छात्रवृत्ति (कक्षा 9 व 10) आवेदन की हार्ड कॉपी 31 दिसम्बर तक विद्यालय कार्यालय में जमा करें।",
+      "titleEn": "Submit UP Pre-Matric Scholarship (Class 9 & 10) hard copy at school office by 31 December.",
+      "link": "students.html#scholarship"
+    },
+    {
+      "id": "ntc-3",
+      "date": "2026-12-14",
+      "targetClass": "9th",
+      "category": "admission",
+      "urgent": false,
+      "titleHi": "कक्षा 9 (52 विद्यार्थी बैच) हेतु स्थानांतरण प्रमाणपत्र (TC), PEN/APAAR ID व आधार सत्यापन अनिवार्य।",
+      "titleEn": "Transfer Certificate (TC), PEN/APAAR ID & Aadhaar verification mandatory for Class 9th batch.",
+      "link": "students.html#admission"
+    },
+    {
+      "id": "ntc-4",
+      "date": "2026-12-08",
+      "targetClass": "All",
+      "category": "general",
+      "urgent": false,
+      "titleHi": "अभिभावक-शिक्षक बैठक (PTM) माह के अंतिम शनिवार को प्रातः 10:00 बजे मुल्लापाड़ा, रोरावर परिसर में आयोजित होगी।",
+      "titleEn": "Parent-Teacher Meeting (PTM) will be held on the last Saturday at 10:00 AM at Mullapada, Roravar campus.",
+      "link": "contact.html"
+    }
+  ],
+  "toppers": [
+    {
+      "id": "top-1",
+      "rank": 1,
+      "nameEn": "Shahana",
+      "nameHi": "शहाना",
+      "examYear": "2026",
+      "marks": "464/600",
+      "percentage": "77.33%"
+    },
+    {
+      "id": "top-2",
+      "rank": 2,
+      "nameEn": "Shayba",
+      "nameHi": "शायबा",
+      "examYear": "2026",
+      "marks": "454/600",
+      "percentage": "75.67%"
+    },
+    {
+      "id": "top-3",
+      "rank": 3,
+      "nameEn": "Zikra",
+      "nameHi": "ज़िकरा",
+      "examYear": "2026",
+      "marks": "451/600",
+      "percentage": "75.17%"
+    },
+    {
+      "id": "top-4",
+      "rank": 4,
+      "nameEn": "Aas Mohammad",
+      "nameHi": "आस मोहम्मद",
+      "examYear": "2026",
+      "marks": "449/600",
+      "percentage": "74.83%"
+    },
+    {
+      "id": "top-5",
+      "rank": 5,
+      "nameEn": "Subhan",
+      "nameHi": "सुभान",
+      "examYear": "2026",
+      "marks": "415/600",
+      "percentage": "69.17%"
+    }
+  ]
+}
